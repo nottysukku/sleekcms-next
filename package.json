@@ -1,0 +1,28 @@
+{
+  "name": "sleekcms-next",
+  "version": "0.3.0",
+  "description": "Generate complete Next.js apps from SleekCMS content with AI-powered code generation",
+  "bin": {
+    "sleekcms-next": "index.js"
+  },
+  "license": "MIT",
+  "files": [
+    "index.js",
+    "README.md",
+    "CHANGELOG.md",
+    "RELEASE_NOTES_v0.2.0.md"
+  ],
+  "keywords": ["sleekcms", "next.js", "scaffold", "cms", "boilerplate", "code-generation", "ai", "openai", "claude", "gemini"],
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "openai": "^4.0.0",
+    "@anthropic-ai/sdk": "^0.24.0",
+    "chalk": "^4.1.2",
+    "ora": "^5.4.1",
+    "boxen": "^5.1.2",
+    "inquirer": "^8.2.5",
+    "figlet": "^1.6.0"
+  }
+}
